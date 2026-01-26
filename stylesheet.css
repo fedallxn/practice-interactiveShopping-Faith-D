@@ -1,0 +1,66 @@
+body {
+    background-image: url('https://cm.magefan.com/magefan_blog/shopping-cart2.png');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+h1 {
+    font-family: "Fascinate", system-ui;
+    color: rgb(25, 25, 35);
+}
+.empty-message {
+    font-style: italic;
+}
+.container {
+    background: rgb(214, 239, 255);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /*THIS PUTS A SHADOW AROUND THE BOX!! it's so cool, def borrowed this!!*/
+    border:dashed rgb(25, 25, 35);
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+}
+#itemInput {
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+#addButton {
+    background-color: rgb(252, 213, 129);
+    color: black;
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 400;
+    font-variant: small-caps;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+#addButton:hover {
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.493);
+}
+.deleteIt {
+    background-color: rgb(254, 101, 79);
+    color: black;
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 400;
+    font-variant: small-caps;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+}
+.deleteIt:hover {
+    box-shadow: 0 5px 15px rgb(102, 126, 234, 0.493);
+}
+#shoppingCart li {
+    font-family: "Cal Sans", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    padding: 3px;
+}
+
+
+
+
+
